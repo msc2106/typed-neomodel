@@ -24,7 +24,6 @@ build-backend = "hatchling.build"
 
 [tool.ruff]
 target-version = "py312"
-exclude = ["alembic"]
 
 [tool.ruff.lint]
 select = [
